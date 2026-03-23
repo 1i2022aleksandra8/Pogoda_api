@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pogoda</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #d1d1d1;
+            padding: 40px;
+        }
+        #container {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input {
+            width: 375px;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            width: 399px;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="container">
+    <h2>Sprawdź pogodę ☁️</h2>
+
+    <input type="text" id="city" placeholder="Wpisz miasto...">
+    <button onclick="getWeather()">Pobierz pogodę</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
